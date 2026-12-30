@@ -2743,26 +2743,67 @@
   <section class="view-pane" id="view-bom" role="tabpanel" aria-labelledby="tabBtn-view-bom">
     <div class="card">
       <div class="card-head">
-        <h2>3S Benchtop Student BOM &amp; 8S Flight-Scale Migration</h2>
-        <span class="pill ok">Est. Total: ₹3,000</span>
+        <h2>3S Benchtop Component Estimate</h2>
+        <span class="pill ok">Estimated total: ₹6,770.50</span>
       </div>
-      <p class="sub">Approximate Indian student prototype costs (INR) alongside the equivalent flight-scale smallsat subsystem architecture.</p>
+      <p class="sub">Itemized student prototype estimate in INR, based on the supplied component price sheet. Unit prices are estimates and may change; shipping may be extra. Confirm the exact variant and compatibility with the supplier.</p>
       <div class="table-scroll">
         <table>
-          <thead>
-            <tr><th>Subsystem</th><th>3S Benchtop Prototype</th><th>Est. Cost (INR)</th><th>8S+ Flight-Scale Architecture</th></tr>
-          </thead>
+          <thead><tr><th>Category</th><th>Component</th><th>Qty</th><th>Unit estimate</th><th>Line total</th><th>Source</th></tr></thead>
           <tbody>
-            <tr><td><strong>Controller</strong></td><td>ESP32 DevKit V1 (30-pin)</td><td class="num">₹450</td><td>Rad-tolerant MCU/FPGA + Watchdog &amp; ECC</td></tr>
-            <tr><td><strong>Cells</strong></td><td>3× Protected 18650 Li-ion (2.2 Ah)</td><td class="num">₹750</td><td>Space-screened cells + cell-level fuses</td></tr>
-            <tr><td><strong>Voltage Sensing</strong></td><td>1% R-Dividers + ADS1115 (16-bit)</td><td class="num">₹300</td><td>Stacked BMS AFE IC (BQ76952 / LTC6811)</td></tr>
-            <tr><td><strong>Current Sensing</strong></td><td>INA219 High-Side (R100 0.1Ω)</td><td class="num">₹220</td><td>Isolated Precision Shunt / Hall Sensor</td></tr>
-            <tr><td><strong>Thermal + Heater</strong></td><td>3× NTC 10kΩ + Kapton Strip Heater</td><td class="num">₹380</td><td>Redundant PT1000 RTDs + Foil Heaters</td></tr>
-            <tr><td><strong>Balancing + Cutoff</strong></td><td>3× MOSFET + 10Ω 5W + SRD-05VDC</td><td class="num">₹420</td><td>Active Inductive Balancer + Back-to-Back MOSFETs</td></tr>
-            <tr><td><strong>RF Telemetry</strong></td><td>SX1278 (Ra-02) 433 MHz LoRa</td><td class="num">₹480</td><td>Space UHF/S-Band CCSDS Transceiver</td></tr>
+            <tr><td>Controller</td><td>ESP32 DevKit V1 (WROOM-32, 30-pin)</td><td class="num">2</td><td class="num">₹399</td><td class="num">₹798</td><td><a href="https://www.componentsbazaar.in/product/cb-mcu-003" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Controller</td><td>USB data cable (match board's USB port)</td><td class="num">2</td><td class="num">₹100</td><td class="num">₹200</td><td><a href="https://circuit-city.in/shop/" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Battery & charging</td><td>Protected 3S 18650 Li-ion pack with BMS and 4-pin balance lead</td><td class="num">1</td><td class="num">₹1,700</td><td class="num">₹1,700</td><td><a href="https://www.amazon.in/s?k=3S+18650+battery+pack+BMS+balance+lead" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Battery & charging</td><td>12.6 V Li-ion charger compatible with pack</td><td class="num">1</td><td class="num">₹499</td><td class="num">₹499</td><td><a href="https://robu.in/" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Sensing</td><td>ADS1115 module</td><td class="num">1</td><td class="num">₹164</td><td class="num">₹164</td><td><a href="https://amelectronics.in/shop/" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Sensing</td><td>INA219 module</td><td class="num">1</td><td class="num">₹105</td><td class="num">₹105</td><td><a href="https://amelectronics.in/shop/" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Sensing</td><td>DS18B20 temperature sensor (includes 1 spare)</td><td class="num">4</td><td class="num">₹56</td><td class="num">₹224</td><td><a href="https://circuit-city.in/shop/" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Control</td><td>4-channel relay module, 3.3 V trigger compatible</td><td class="num">1</td><td class="num">₹685</td><td class="num">₹685</td><td><a href="https://kuriosity.in/" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Resistors</td><td>10 kΩ, 0.1% or 1% (voltage dividers)</td><td class="num">3</td><td class="num">₹3</td><td class="num">₹9</td><td><a href="https://amelectronics.in/shop/" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Resistors</td><td>22 kΩ, 0.1% or 1% (voltage dividers)</td><td class="num">2</td><td class="num">₹3</td><td class="num">₹6</td><td><a href="https://amelectronics.in/shop/" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Resistors</td><td>39 kΩ, 0.1% or 1% (voltage dividers)</td><td class="num">1</td><td class="num">₹5</td><td class="num">₹5</td><td><a href="https://amelectronics.in/shop/" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Resistors</td><td>4.7 kΩ (DS18B20 pull-up)</td><td class="num">1</td><td class="num">₹2</td><td class="num">₹2</td><td><a href="https://amelectronics.in/shop/" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Resistors</td><td>47 Ω, 1 W (balancing)</td><td class="num">3</td><td class="num">₹10</td><td class="num">₹30</td><td><a href="https://amelectronics.in/shop/" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Resistors</td><td>22 Ω, 10 W (test load)</td><td class="num">2</td><td class="num">₹40</td><td class="num">₹80</td><td><a href="https://www.amazon.in/s?k=22+ohm+10w+resistor" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Resistors</td><td>100 Ω, 5 W (imbalance fault)</td><td class="num">1</td><td class="num">₹25</td><td class="num">₹25</td><td><a href="https://www.amazon.in/s?k=100+ohm+5w+resistor" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Resistors</td><td>47 Ω, 5 W (heating fault)</td><td class="num">1</td><td class="num">₹25</td><td class="num">₹25</td><td><a href="https://www.amazon.in/s?k=47+ohm+5w+resistor" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Wiring & tools</td><td>Breadboard</td><td class="num">2</td><td class="num">₹79</td><td class="num">₹158</td><td><a href="https://www.componentsbazaar.in/product/cb-mcu-003" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Wiring & tools</td><td>Jumper wires: M-M set</td><td class="num">1</td><td class="num">₹45</td><td class="num">₹45</td><td><a href="https://circuit-city.in/shop/" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Wiring & tools</td><td>Jumper wires: M-F set</td><td class="num">1</td><td class="num">₹55</td><td class="num">₹55</td><td><a href="https://circuit-city.in/shop/" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Wiring & tools</td><td>Jumper wires: F-F set</td><td class="num">1</td><td class="num">₹55</td><td class="num">₹55</td><td><a href="https://circuit-city.in/shop/" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Wiring & tools</td><td>22 AWG silicone wire</td><td class="num">2</td><td class="num">₹75</td><td class="num">₹150</td><td><a href="https://www.amazon.in/s?k=22+AWG+silicone+wire" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Wiring & tools</td><td>Screw terminal blocks</td><td class="num">4</td><td class="num">₹20</td><td class="num">₹80</td><td><a href="https://www.amazon.in/s?k=screw+terminal+block+2+pin" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Wiring & tools</td><td>Toggle switches (fault injection)</td><td class="num">3</td><td class="num">₹25</td><td class="num">₹75</td><td><a href="https://www.amazon.in/s?k=toggle+switch+SPST" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Wiring & tools</td><td>Inline fuse holder</td><td class="num">1</td><td class="num">₹50</td><td class="num">₹50</td><td><a href="https://www.amazon.in/s?k=inline+blade+fuse+holder" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Wiring & tools</td><td>2 A fuses</td><td class="num">3</td><td class="num">₹10</td><td class="num">₹30</td><td><a href="https://www.amazon.in/s?k=2A+blade+fuse" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Wiring & tools</td><td>Fire-resistant battery storage bag</td><td class="num">1</td><td class="num">₹500</td><td class="num">₹500</td><td><a href="https://www.amazon.in/s?k=lipo+battery+safety+bag" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td>Wiring & tools</td><td>Multimeter (if you cannot borrow one)</td><td class="num">1</td><td class="num">₹400</td><td class="num">₹400</td><td><a href="https://www.amazon.in/s?k=digital+multimeter" target="_blank" rel="noopener noreferrer">Supplier</a></td></tr>
+            <tr><td colspan="4"><strong>Subtotal</strong></td><td class="num"><strong>₹6,155.00</strong></td><td></td></tr>
+            <tr><td colspan="4">Contingency (10%)</td><td class="num">₹615.50</td><td></td></tr>
+            <tr><td colspan="4"><strong>Estimated total</strong></td><td class="num"><strong>₹6,770.50</strong></td><td></td></tr>
           </tbody>
         </table>
       </div>
+      <p class="sub" style="margin:12px 0 0">Safety: Do not deliberately heat or imbalance a live lithium-ion battery pack during fault testing.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h2>8S+ Flight-Scale Migration</h2><span class="pill aqua">Architecture comparison</span></div>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Subsystem</th><th>3S Benchtop Prototype</th><th>8S+ Flight-Scale Architecture</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Controller</strong></td><td>ESP32 DevKit V1 (30-pin)</td><td>Rad-tolerant MCU/FPGA + watchdog &amp; ECC</td></tr>
+            <tr><td><strong>Cells</strong></td><td>Protected 3S 18650 Li-ion pack with BMS</td><td>Space-screened cells + cell-level fuses</td></tr>
+            <tr><td><strong>Voltage sensing</strong></td><td>ADS1115 + resistor dividers</td><td>Stacked BMS AFE (BQ76952 / LTC6811)</td></tr>
+            <tr><td><strong>Current sensing</strong></td><td>INA219 module</td><td>Isolated precision shunt / Hall sensor</td></tr>
+            <tr><td><strong>Thermal + heater</strong></td><td>DS18B20 sensors + Kapton strip heater</td><td>Redundant PT1000 RTDs + foil heaters</td></tr>
+            <tr><td><strong>Balancing + cutoff</strong></td><td>47 Ω balancing resistors + relay module</td><td>Active inductive balancer + back-to-back MOSFETs</td></tr>
+            <tr><td><strong>RF telemetry</strong></td><td>SX1278 (Ra-02), 433 MHz LoRa</td><td>Space UHF/S-Band CCSDS transceiver</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="sub" style="margin:12px 0 0">The estimate covers the listed student prototype parts and tools; it is separate from the conceptual flight-scale architecture above.</p>
     </div>
 
     <div class="bento-2">
